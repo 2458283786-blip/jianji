@@ -1,0 +1,15 @@
+venv_whisper/
+__pycache__/
+*.pyc
+*.pyo
+models/
+*.pt
+result.json
+keywords.json
+output.mp4
+test.mp4
+*.mp4
+ffmpeg.exe
+ffmpeg.zip
+python-*.exe
+.reasonix/
